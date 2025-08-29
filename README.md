@@ -17,7 +17,7 @@ This case study analyzes customer visits and order patterns at a breakfast shop 
 - **Dine-in and take-out rates were consistent across days and dishes** -> market both choices: emphasize the dine-in experience with the vibes in the restaurant and hot, fresh dishes while featuring take-out for its convenience
 - **Lowest-traffic days showed no weekday pattern** → explore external factors (e.g., weather, local events)
 
-Full Project: 
+Full Project: [Click me for my code, visualizations, and detailed analysis](https://github.com/Yvonne-Wang-82/breakfast-data-analysis/blob/main/breakfast-shop-sales-analysis.ipynb)
 
 ## Methods
 
